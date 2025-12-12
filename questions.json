@@ -1,0 +1,12 @@
+[
+    {
+        "question": "What is the capital of India?",
+        "options": ["Delhi", "Mumbai", "Kolkata", "Chennai"],
+        "answer": "Delhi"
+    },
+    {
+        "question": "Who developed Python?",
+        "options": ["James Gosling", "Dennis Ritchie", "Guido van Rossum", "Mark Zuckerberg"],
+        "answer": "Guido van Rossum"
+    }
+]
