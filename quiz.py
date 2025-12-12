@@ -16,7 +16,7 @@ def run_quiz():
         for i, opt in enumerate(q["options"], 1):
             print(f"{i}. {opt}")
         
-        answer = int(input("Your answer: "))
+        answer = int(input("Enter option number (1-4): "))
         if q["options"][answer-1] == q["answer"]:
             print("✔ Correct!")
             score += 1
