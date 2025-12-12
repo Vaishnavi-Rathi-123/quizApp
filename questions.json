@@ -1,12 +1,52 @@
 [
     {
-        "question": "What is the capital of India?",
-        "options": ["Delhi", "Mumbai", "Kolkata", "Chennai"],
-        "answer": "Delhi"
+        "question": "Which keyword is used to create a function in Python?",
+        "options": ["function", "def", "create", "fun"],
+        "answer": "def"
     },
     {
-        "question": "Who developed Python?",
-        "options": ["James Gosling", "Dennis Ritchie", "Guido van Rossum", "Mark Zuckerberg"],
-        "answer": "Guido van Rossum"
+        "question": "Which of the following is a mutable data type in Python?",
+        "options": ["Tuple", "String", "List", "Integer"],
+        "answer": "List"
+    },
+    {
+        "question": "What does OOP stand for?",
+        "options": ["Object Oriented Programming", "Objective Output Processing", "Online Operation Program", "Object Operational Point"],
+        "answer": "Object Oriented Programming"
+    },
+    {
+        "question": "Which symbol is used for single-line comments in Python?",
+        "options": ["//", "#", "/* */", "@@"],
+        "answer": "#"
+    },
+    {
+        "question": "Which of the following languages is compiled?",
+        "options": ["Python", "JavaScript", "C++", "HTML"],
+        "answer": "C++"
+    },
+    {
+        "question": "Which data structure uses LIFO (Last In First Out)?",
+        "options": ["Queue", "Array", "Stack", "Tree"],
+        "answer": "Stack"
+    },
+    {
+        "question": "Which HTML tag is used to create a hyperlink?",
+        "options": ["<h1>", "<a>", "<p>", "<link>"],
+        "answer": "<a>"
+    },
+    {
+        "question": "Which operator is used for equality check in Python?",
+        "options": ["=", "==", "===", "!="],
+        "answer": "=="
+    },
+    {
+        "question": "Which of the following is NOT a programming language?",
+        "options": ["Python", "Java", "HTML", "C"],
+        "answer": "HTML"
+    },
+    {
+        "question": "Which of the following is used to repeat a block of code?",
+        "options": ["loop", "if", "while", "return"],
+        "answer": "while"
     }
 ]
